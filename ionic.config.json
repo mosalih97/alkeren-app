@@ -1,0 +1,7 @@
+{
+  "name": "alkeren",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
